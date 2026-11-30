@@ -1,5 +1,79 @@
 [
   {
+    "id": "6b04882ebdb0d58bfb7a7f33",
+    "artist": "PISS",
+    "title": "you made me / skin on linen",
+    "score": 7.9,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-11-30T05:03:00.000Z",
+    "dateFormatted": "November 30, 2026",
+    "url": "/reviews/albums/piss-you-made-me-skin-on-linen/",
+    "description": "A combination of punk, samples, poetry, and performance art fueled by rage and solidarity, the Vancouver band’s debut is not so much about sexual violence as of it.",
+    "reviewer": "Marissa Lorusso",
+    "image": "https://media.pitchfork.com/photos/6b0487d76d6d61b184ee2db3/1:1/w_768,c_limit/PISS%20-%20you%20made%20me%20:%20skin%20on%20linen%20album%20art.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b05dd8840831d48407acc1b",
+    "artist": "Real Bad Man / Fly Anakin",
+    "title": "Bad Blade",
+    "score": 7.7,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rap",
+      "Rap"
+    ],
+    "date": "2026-11-30T05:02:00.000Z",
+    "dateFormatted": "November 30, 2026",
+    "url": "/reviews/albums/real-bad-man-fly-anakin-bad-blade/",
+    "description": "The Virginia rapper’s latest collaborative album is lush and inspired, with an ambling energy that feels born of a creative rush.",
+    "reviewer": "Dash Lewis",
+    "image": "https://media.pitchfork.com/photos/6b05dd22559c52365e388058/1:1/w_768,c_limit/Fly%20Anakin%20Real%20Bad%20Man%20Bad%20Blade.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b05aef6ce5d624cdf14066e",
+    "artist": "Josh Johnson",
+    "title": "Animative",
+    "score": 7.9,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Jazz"
+    ],
+    "date": "2026-11-30T05:01:00.000Z",
+    "dateFormatted": "November 30, 2026",
+    "url": "/reviews/albums/josh-johnson-animative/",
+    "description": "The Los Angeles saxophonist, a member of SML and Jeff Parker’s ETA IVtet, pushes both his horn and familiar jazz idioms in unexpected directions, prioritizing risk without sacrificing cohesion.",
+    "reviewer": "Rae-Aila Crumble",
+    "image": "https://media.pitchfork.com/photos/6b05adcebcd3f798e9a766da/1:1/w_768,c_limit/Josh%20Johnson%20-%20Animative.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b04a658ce5d624cdf13e2d8",
+    "artist": "Polygonia / Simon Popp",
+    "title": "Apiformes",
+    "score": 7,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic",
+      "Experimental",
+      "Electronic"
+    ],
+    "date": "2026-11-30T05:00:00.000Z",
+    "dateFormatted": "November 30, 2026",
+    "url": "/reviews/albums/polygonia-simon-popp-apiformes/",
+    "description": "The electronic producer and jazz drummer collaborate on a set of lucid, dexterous compositions that tinker with the porous boundaries of organic and synthetic sound.",
+    "reviewer": "H.D. Angel",
+    "image": "https://media.pitchfork.com/photos/6b04a5d6bdb0d58bfb7a8441/1:1/w_768,c_limit/Polygonia%20&%20Simon%20Popp%20-%20Apiformes%20album%20art.jpg"
+  },
+  {
     "id": "6b0462903d08ab0a4b79fbc3",
     "artist": "Unknown",
     "title": "La Ola Nocturna: Experimental Songs &amp; Deviant Pop From the Spanish ’80s",
