@@ -1,5 +1,151 @@
 [
   {
+    "id": "6b0ef77a20c959d5caa7e955",
+    "artist": "Peter Gabriel",
+    "title": "o\\i",
+    "score": 6.6,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-02T05:03:00.000Z",
+    "dateFormatted": "December 2, 2026",
+    "url": "/reviews/albums/peter-gabriel-o-i/",
+    "description": "The art-rocker’s 80-minute follow-up to 2023’s <em>i/o</em> could use some editing, but its best moments reveal an artist still driven by a restless intellectual curiosity.",
+    "reviewer": "Brad Sanders",
+    "image": "https://media.pitchfork.com/photos/6b0ef6c764376ba40c473968/1:1/w_768,c_limit/Peter%20Gabriel%20o:i.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b0f23068168a67784757f14",
+    "artist": "Tay-K",
+    "title": "#MonstersUnderMyBed",
+    "score": 6,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rap"
+    ],
+    "date": "2026-12-02T05:02:00.000Z",
+    "dateFormatted": "December 2, 2026",
+    "url": "/reviews/albums/tay-k-monstersundermybed/",
+    "description": "In 2017, “The Race” made teenage fugitive Tay-K a star. Now serving 80 years for murder, he returns with a new album that bleakly suggests the mature rapper he could have become.",
+    "reviewer": "Samuel Hyland",
+    "image": "https://media.pitchfork.com/photos/6b0f226420c959d5caa7ef58/1:1/w_768,c_limit/Tay-K%20-%20#MonstersUnderMyBed%20album%20art.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b0eeb766bf32781faaf8425",
+    "artist": "Trá Pháidín",
+    "title": "Cloch ‘s Claí",
+    "score": 7.8,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock",
+      "Folk/Country"
+    ],
+    "date": "2026-12-02T05:01:00.000Z",
+    "dateFormatted": "December 2, 2026",
+    "url": "/reviews/albums/tra-phaidin-cloch-s-clai/",
+    "description": "Inspired by a satirical novel by Flann O’Brien, the Irish band’s folk-inspired post-rock mounts a spirited defense of the Irish language amid the country’s crises of housing and overtourism.",
+    "reviewer": "Matthew Blackwell",
+    "image": "https://media.pitchfork.com/photos/6b0ede84bec8cbde96e5daf7/1:1/w_768,c_limit/Tra%CC%81%20Pha%CC%81idi%CC%81n%20-%20Cloch%20%E2%80%98s%20Clai%CC%81.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b0f16e564376ba40c473d8a",
+    "artist": "Torture Methods",
+    "title": "Dark Realities for the Quasi-Angelic",
+    "score": 7.3,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic",
+      "Experimental"
+    ],
+    "date": "2026-12-02T05:00:00.000Z",
+    "dateFormatted": "December 2, 2026",
+    "url": "/reviews/albums/torture-methods-dark-realities-for-the-quasi-angelic/",
+    "description": "Grant Chapman’s second album targets the gloomy overlap between black metal and UK garage, with abstract electronic tracks equally suited for dancing and contemplating ritual sacrifice.",
+    "reviewer": "Sadie Sartini Garner",
+    "image": "https://media.pitchfork.com/photos/6b0f168a6bf32781faaf89a0/1:1/w_768,c_limit/Torture%20Methods-Dark%20Realities%20for%20the%20Quasi-Angelic.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b0dadc6a40c6b816d9190a7",
+    "artist": "Toro y Moi",
+    "title": "Unusua",
+    "score": 6.6,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic"
+    ],
+    "date": "2026-12-01T05:03:00.000Z",
+    "dateFormatted": "December 1, 2026",
+    "url": "/reviews/albums/toro-y-moi-unusua/",
+    "description": "The shapeshifting indie musician changes tack yet again, swapping his habitual stylistic markers&#8212;psych pop, emo rap, low-key dance bangers&#8212;for synth-heavy ambient and sentimental piano.",
+    "reviewer": "Larry Fitzmaurice",
+    "image": "https://media.pitchfork.com/photos/6b0dacabef3d360cb295fefc/1:1/w_768,c_limit/Toro%20y%20Moi%20-%20Unusua.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b0db0de26924ca26c36a96e",
+    "artist": "SOB X RBE",
+    "title": "From the Land",
+    "score": 7.2,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rap"
+    ],
+    "date": "2026-12-01T05:02:00.000Z",
+    "dateFormatted": "December 1, 2026",
+    "url": "/reviews/albums/sob-x-rbe-from-the-land/",
+    "description": "Now working as a trio, the Bay Area group returns with a new album that injects the hard-nosed raps and springy electro basslines with a dose of smooth R&amp;B.",
+    "reviewer": "Stephen Kearse",
+    "image": "https://media.pitchfork.com/photos/6b0daff5a40c6b816d9190ac/1:1/w_768,c_limit/SOB%20X%20RBE%20-%20From%20the%20Land%20album%20art.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6aff5094326ff04da6b70472",
+    "artist": "Willi Carlisle",
+    "title": "The Universal Bubba",
+    "score": 8,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Folk/Country"
+    ],
+    "date": "2026-12-01T05:01:00.000Z",
+    "dateFormatted": "December 1, 2026",
+    "url": "/reviews/albums/willi-carlisle-the-universal-bubba/",
+    "description": "Produced by Tyler Childers, the 17-track album from the Midwestern songwriter is a vivid set of radical folk music full of empathy, humor, and defiant visions of building something better.",
+    "reviewer": "Grayson Haver Currin",
+    "image": "https://media.pitchfork.com/photos/6aff502b104cac284ab81c57/1:1/w_768,c_limit/Willi%20Carlisle%20-%20The%20Universal%20Bubba%20album%20art.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b0dd04ebbcb08deb7f3fc36",
+    "artist": "UNIIQU3",
+    "title": "Mass Appeal",
+    "score": 7.6,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic"
+    ],
+    "date": "2026-12-01T05:00:00.000Z",
+    "dateFormatted": "December 1, 2026",
+    "url": "/reviews/albums/uniiqu3-mass-appeal/",
+    "description": "The reigning queen of Jersey club celebrates elite status with an airline-themed album that considers her work as a hub for the genre’s global expansion.",
+    "reviewer": "Jesse Dorris",
+    "image": "https://media.pitchfork.com/photos/6b0dc9c3c185940fa89bcce3/1:1/w_768,c_limit/UNIIQU3%20-%20Mass%20Appeal%20album%20art.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b04882ebdb0d58bfb7a7f33",
     "artist": "PISS",
     "title": "you made me / skin on linen",
