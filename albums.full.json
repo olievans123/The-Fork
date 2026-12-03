@@ -1,5 +1,77 @@
 [
   {
+    "id": "6b1074c315b6a90594f0006d",
+    "artist": "Star’s Revenge",
+    "title": "Star’s Revenge II",
+    "score": 7,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-03T05:03:00.000Z",
+    "dateFormatted": "December 3, 2026",
+    "url": "/reviews/albums/stars-revenge-stars-revenge-ii/",
+    "description": "The band led by Geese guitarist Emily Green and Sunflower Bean drummer Olive Faber cuts loose with no-frills rock music on its pleasantly familiar second album.",
+    "reviewer": "Abby Jones",
+    "image": "https://media.pitchfork.com/photos/6b1073d7adce08839c83760f/1:1/w_768,c_limit/Star's%20Revenge%20Star's%20Revenge%20II.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b1039f313e5b38f160891be",
+    "artist": "Lorenzo Senni",
+    "title": "All Ages",
+    "score": 7.3,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic"
+    ],
+    "date": "2026-12-03T05:02:00.000Z",
+    "dateFormatted": "December 3, 2026",
+    "url": "/reviews/albums/lorenzo-senni-all-ages/",
+    "description": "Departing from the clinically deconstructed trance he’s best known for, the Italian electronic musician embraces the spirit of emo on an album paying tribute to his hardcore and skateboarding roots.",
+    "reviewer": "Andrew Ryce",
+    "image": "https://media.pitchfork.com/photos/6b10383b15b6a90594effb58/1:1/w_768,c_limit/Lorenzo%20Senni%20-%20All%20Ages.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b10728013e5b38f160898a6",
+    "artist": "Harmony Index",
+    "title": "Lights On",
+    "score": 7.5,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic"
+    ],
+    "date": "2026-12-03T05:01:00.000Z",
+    "dateFormatted": "December 3, 2026",
+    "url": "/reviews/albums/harmony-index-lights-on/",
+    "description": "The L.A. artist keeps her misty, hungover club music exciting with tight pop songcraft and surprising detours.",
+    "reviewer": "Sam Goldner",
+    "image": "https://media.pitchfork.com/photos/6b1070fa13e5b38f160898a1/1:1/w_768,c_limit/Harmony%20Index%20Lights%20On.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b105c9813e5b38f16089591",
+    "artist": "Katie Dey",
+    "title": "universal will",
+    "score": 7.6,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic"
+    ],
+    "date": "2026-12-03T05:00:00.000Z",
+    "dateFormatted": "December 3, 2026",
+    "url": "/reviews/albums/katie-dey-universal-will/",
+    "description": "On her seventh album, the Australian songwriter and producer expresses angst about soul-rotting algorithms and digital surveillance in a set of ambitious, guitar-heavy compositions.",
+    "reviewer": "Aly Eleanor",
+    "image": "https://media.pitchfork.com/photos/6b105c3dd009d1c29b96763e/1:1/w_768,c_limit/Katie%20Dey-%20universal%20will.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b0ef77a20c959d5caa7e955",
     "artist": "Peter Gabriel",
     "title": "o\\i",
