@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://the-fork.vercel.app/</loc><priority>1.0</priority></url>
+<url><loc>https://the-fork.vercel.app/album/slayyyter-wor-t-man-in-america</loc><priority>0.6</priority></url>
+<url><loc>https://the-fork.vercel.app/album/serpentwithfeet-sentinel-ep</loc><priority>0.6</priority></url>
+<url><loc>https://the-fork.vercel.app/album/eterna-push</loc><priority>0.6</priority></url>
+<url><loc>https://the-fork.vercel.app/album/2nd-grade-girls-and-boys</loc><priority>0.6</priority></url>
 <url><loc>https://the-fork.vercel.app/album/star-s-revenge-star-s-revenge-ii</loc><priority>0.6</priority></url>
 <url><loc>https://the-fork.vercel.app/album/lorenzo-senni-all-ages</loc><priority>0.6</priority></url>
 <url><loc>https://the-fork.vercel.app/album/harmony-index-lights-on</loc><priority>0.6</priority></url>

@@ -1,5 +1,77 @@
 [
   {
+    "id": "6b11cb220e0c5c07743680bb",
+    "artist": "Slayyyter",
+    "title": "wor$t man in america",
+    "score": 8.1,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Pop/R&B"
+    ],
+    "date": "2026-12-04T05:03:00.000Z",
+    "dateFormatted": "December 4, 2026",
+    "url": "/reviews/albums/slayyyter-worst-man-in-america/",
+    "description": "The companion to <em>WOR$T GIRL IN AMERICA</em> ups the ante on everything that made Slayyyter’s breakout year so compelling. It is softer and more sentimental than its predecessor but every bit as thrilling.",
+    "reviewer": "Shaad D’Souza",
+    "image": "https://media.pitchfork.com/photos/6ac3ec5f020a9d6023f36938/1:1/w_768,c_limit/Slayyyter-Wor$t-Man-in-America.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b1045e69a82f14f78b3db45",
+    "artist": "serpentwithfeet",
+    "title": "sentinel EP",
+    "score": 7.5,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Pop/R&B"
+    ],
+    "date": "2026-12-04T05:02:00.000Z",
+    "dateFormatted": "December 4, 2026",
+    "url": "/reviews/albums/serpentwithfeet-sentinel-ep/",
+    "description": "After two albums of joyous R&amp;B, the singer and producer returns to more experimental terrain on an EP dedicated to the lovers who watch over us.",
+    "reviewer": "Stephen Kearse",
+    "image": "https://media.pitchfork.com/photos/6b1044ca15b6a90594effc16/1:1/w_768,c_limit/serpentwithfeet%20-%20sentinel.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b1186220e0c5c0774367cd2",
+    "artist": "Eterna",
+    "title": "Push",
+    "score": 7.3,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-04T05:01:00.000Z",
+    "dateFormatted": "December 4, 2026",
+    "url": "/reviews/albums/eterna-push/",
+    "description": "On his third album of lonesome, languid rock songs, Guillem Peeters sinks into a mode of extreme introversion, probing feelings of dissociation and disconnection.",
+    "reviewer": "Colin Joyce",
+    "image": "https://media.pitchfork.com/photos/6b11859cc0c934ee30875a57/1:1/w_768,c_limit/Eterna-Push.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b1186e4a3fc60bc55232952",
+    "artist": "2nd Grade",
+    "title": "Girls and Boys",
+    "score": 7.5,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-04T05:00:00.000Z",
+    "dateFormatted": "December 4, 2026",
+    "url": "/reviews/albums/2nd-grade-girls-and-boys/",
+    "description": "The Philadelphia power-pop band sticks to its strengths on a conceptual, 20-song album that scales back the quirk without losing the charm.",
+    "reviewer": "Ben Salmon",
+    "image": "https://media.pitchfork.com/photos/6af61863caedaca031305299/1:1/w_768,c_limit/2nd%20Grade%20Girls%20and%20Boys.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b1074c315b6a90594f0006d",
     "artist": "Star’s Revenge",
     "title": "Star’s Revenge II",
