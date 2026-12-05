@@ -1,5 +1,21 @@
 [
   {
+    "id": "6b1315df05af6b194b1aacd1",
+    "artist": "Unknown",
+    "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+    "score": 7.1,
+    "bnm": false,
+    "bnr": false,
+    "genres": [],
+    "date": "2026-12-05T05:00:00.000Z",
+    "dateFormatted": "December 5, 2026",
+    "url": "/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/",
+    "description": "Lana Del Rey, Travis Scott, 100 gecs, and many more contribute unreleased songs to soundtrack the monocultural event of the year. It’s a snapshot of what’s popular now and what will be popular for years to come.",
+    "reviewer": "Drew Millard",
+    "image": "https://media.pitchfork.com/photos/6b131469922845a52de49e72/1:1/w_768,c_limit/Grand%20Theft%20Auto%20VI%20The%20Album%20Deluxe%20Edition.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b11cb220e0c5c07743680bb",
     "artist": "Slayyyter",
     "title": "wor$t man in america",
