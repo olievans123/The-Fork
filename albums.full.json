@@ -1,5 +1,23 @@
 [
   {
+    "id": "6b131b836c13e46b46829dcb",
+    "artist": "American Music Club",
+    "title": "Everclear",
+    "score": 8.9,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-06T05:00:00.000Z",
+    "dateFormatted": "December 6, 2026",
+    "url": "/reviews/albums/american-music-club-everclear/",
+    "description": "Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit the San Francisco band’s extraordinary breakthrough, a deathly yet warmhearted ’90s rock album that sounds like it’s coming apart at the seams.",
+    "reviewer": "Sam Sodomsky",
+    "image": "https://media.pitchfork.com/photos/6b131b121c5953f24fad7b54/1:1/w_768,c_limit/American%20Music%20Club%20Everclear.jpg",
+    "releaseYear": 1991
+  },
+  {
     "id": "6b1315df05af6b194b1aacd1",
     "artist": "Unknown",
     "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
