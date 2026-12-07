@@ -1,5 +1,79 @@
 [
   {
+    "id": "6b12d6c8922845a52de49c2b",
+    "artist": "Damon Locks / D-Composed",
+    "title": "Dawning",
+    "score": 7.4,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Jazz",
+      "Experimental",
+      "Experimental"
+    ],
+    "date": "2026-12-07T05:03:00.000Z",
+    "dateFormatted": "December 7, 2026",
+    "url": "/reviews/albums/damon-locks-d-composed-dawning/",
+    "description": "As artists-in-residence at a newly inaugurated Chicago cultural center, the Black chamber-music collective invites the experimental producer for an improvised session in this live recording.",
+    "reviewer": "Matthew Blackwell",
+    "image": "https://media.pitchfork.com/photos/6b12d2d67bec61abbb3355f8/1:1/w_768,c_limit/Damon%20Locks%20&%20D-Composed%20-%20Dawning.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b130dccc11e3165a3d2e16c",
+    "artist": "Introspekt",
+    "title": "Mutant Transmissions EP",
+    "score": 7.5,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic"
+    ],
+    "date": "2026-12-07T05:02:00.000Z",
+    "dateFormatted": "December 7, 2026",
+    "url": "/reviews/albums/introspekt-mutant-transmissions-ep/",
+    "description": "The L.A./NYC DJ and producer looks to early dubstep and UK garage for inspiration, but her primary interest is in opening portals, whether to other club styles or more sensual ways of being.",
+    "reviewer": "H.D. Angel",
+    "image": "https://media.pitchfork.com/photos/6b130d68b0dd60511b9cb804/1:1/w_768,c_limit/Introspekt%20-%20Mutant%20Transmissions%20EP.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b12ddb8a90b290f0f4a4d33",
+    "artist": "amil raja",
+    "title": "ephemera",
+    "score": 8.2,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic"
+    ],
+    "date": "2026-12-07T05:01:00.000Z",
+    "dateFormatted": "December 7, 2026",
+    "url": "/reviews/albums/amil-raja-ephemera/",
+    "description": "The London-based producer’s 10-track mixtape is a wildly evocative, sample-based collage of sweeping neo-grime and soundscapey acoustics that can locate the melancholy in anything.",
+    "reviewer": "James Gui",
+    "image": "https://media.pitchfork.com/photos/6b12dd4d6c13e46b46829ada/1:1/w_768,c_limit/amil%20raja%20ephemera.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b1074d0a85af94c319031f4",
+    "artist": "The Cindys",
+    "title": "Love Century",
+    "score": 7.2,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-07T05:00:00.000Z",
+    "dateFormatted": "December 7, 2026",
+    "url": "/reviews/albums/the-cindys-love-century/",
+    "description": "Subtly experimenting with a classic style, the debut full-length from the UK jangle-pop band is equally reverential and self-aware.",
+    "reviewer": "Hayden Merrick",
+    "image": "https://media.pitchfork.com/photos/6b12d5e36ee52ccf92d8bd44/1:1/w_768,c_limit/The%20Cindys%20Love%20Century.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b131b836c13e46b46829dcb",
     "artist": "American Music Club",
     "title": "Everclear",
