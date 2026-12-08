@@ -1,5 +1,77 @@
 [
   {
+    "id": "6b16d3d08b67fc344c05657d",
+    "artist": "Rockie Rode",
+    "title": "Babylon",
+    "score": 8,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-08T05:03:00.000Z",
+    "dateFormatted": "December 8, 2026",
+    "url": "/reviews/albums/rockie-rode-babylon/",
+    "description": "On her second record of 2026, the New York singer-songwriter carves out her own vision of Americana, lacing her loner anthems with wit, sentimentality, and a brutal sense of humor.",
+    "reviewer": "Shaad D’Souza",
+    "image": "https://media.pitchfork.com/photos/6af4dd28c2e4f0221b643482/1:1/w_768,c_limit/Rockie-Rode-Babylon.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b16ce66f90633bdb5033696",
+    "artist": "Ninajirachi",
+    "title": "I Love My Computer, All My Friends Are Inside It",
+    "score": 7.6,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic"
+    ],
+    "date": "2026-12-08T05:02:00.000Z",
+    "dateFormatted": "December 8, 2026",
+    "url": "/reviews/albums/ninajirachi-i-love-my-computer-all-my-friends-are-inside-it/",
+    "description": "Remixers like Madeon, underscores, and Dylan Brady tackle songs from the Australian producer’s 2025 album, mapping their own experiences of life online onto the record’s digital coming-of-age story.",
+    "reviewer": "Harry Tafoya",
+    "image": "https://media.pitchfork.com/photos/6b16cdb7ae09255ef36a07ec/1:1/w_768,c_limit/Ninajirachi%20-%20I%20Love%20My%20Computer%20All%20My%20Friends%20Are%20Inside%20It.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b16f5190c52cb364d2b2d4f",
+    "artist": "Belly Gang Kushington ",
+    "title": "GOOD DOPE SELL ITSELF",
+    "score": 6,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rap"
+    ],
+    "date": "2026-12-08T05:01:00.000Z",
+    "dateFormatted": "December 8, 2026",
+    "url": "/reviews/albums/belly-gang-kushington-good-dope-sell-itself/",
+    "description": "On his second album, the hitmaking Atlanta rapper keeps up the momentum but limits his potential by sticking so closely to trap revivalism.",
+    "reviewer": "Matthew Ritchie",
+    "image": "https://media.pitchfork.com/photos/6b16f438bcb6e933fe872fc0/1:1/w_768,c_limit/Belly%20Gang%20Kushington%20Good%20Dope%20Sells%20Itself.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b1715a1ed67dff79701da8c",
+    "artist": "Starcleaner Reunion",
+    "title": "Umbrella",
+    "score": 7.7,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-08T05:00:00.000Z",
+    "dateFormatted": "December 8, 2026",
+    "url": "/reviews/album/starcleaner-reunion-umbrella/",
+    "description": "The indie-pop band’s pulsating debut is a DIY record that sounds like a million bucks, recalling Stereolab in its tightly layered, genre-spanning approach.",
+    "reviewer": "Ben Cardew",
+    "image": "https://media.pitchfork.com/photos/6b17151bed67dff79701da7c/1:1/w_768,c_limit/Starcleaner%20Reunion%20Umbrella.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b12d6c8922845a52de49c2b",
     "artist": "Damon Locks / D-Composed",
     "title": "Dawning",
