@@ -1,5 +1,78 @@
 [
   {
+    "id": "6b1836375c52a1c930a16b44",
+    "artist": "Burial",
+    "title": "Shy Occult / Laters EP",
+    "score": 5.9,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic"
+    ],
+    "date": "2026-12-09T05:03:00.000Z",
+    "dateFormatted": "December 9, 2026",
+    "url": "/reviews/albums/burial-shy-occult-laters-ep/",
+    "description": "The UK producer’s latest meditation on rave nostalgia stretches two tracks of ghostly breaks and crumbling 2-step grooves to epic, sprawling&#8212;some might say meandering&#8212;extremes.",
+    "reviewer": "Daniel Bromfield",
+    "image": "https://media.pitchfork.com/photos/6b183ae32706e6093d5994ce/1:1/w_768,c_limit/Burial%20-%20Shy%20Occult%20Laters%20EP%20digi.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b182f35697129720b5490c7",
+    "artist": "Éliane Radigue",
+    "title": "Occam XIII, Occam River XI, Occam V",
+    "score": 7.7,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic",
+      "Experimental"
+    ],
+    "date": "2026-12-09T05:02:00.000Z",
+    "dateFormatted": "December 9, 2026",
+    "url": "/reviews/albums/eliane-radigue-occam-xiii-occam-river-xi-occam-v/",
+    "description": "A set of durational drone pieces for bassoon and cello highlights the intense focus of the late French composer’s work.",
+    "reviewer": "Vanessa Ague",
+    "image": "https://media.pitchfork.com/photos/6b182e66e45a4a7db51e5150/1:1/w_768,c_limit/Eliane%20Radigue%20-%20Occam%20XIII,%20Occam%20River%20XI,%20Occam%20V%20.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b180d04697129720b548aa5",
+    "artist": "Polo Perks ",
+    "title": "3500",
+    "score": 7.6,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rap"
+    ],
+    "date": "2026-12-09T05:01:00.000Z",
+    "dateFormatted": "December 9, 2026",
+    "url": "/reviews/albums/polo-perks-3500/",
+    "description": "On his latest record, the New York rapper flips through punk and shoegaze loops, emotional highs and lows, and regional styles, but stays anchored in his gruff, braggadocious personality.",
+    "reviewer": "Oba Awolowo",
+    "image": "https://media.pitchfork.com/photos/6b180cae51c0da93673ef27f/1:1/w_768,c_limit/Polo%20Perks-3500.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b184e4a5c52a1c930a16b4e",
+    "artist": "Cleo Sol",
+    "title": "Gentlewoman",
+    "score": 6.8,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Pop/R&B"
+    ],
+    "date": "2026-12-09T05:00:00.000Z",
+    "dateFormatted": "December 9, 2026",
+    "url": "/reviews/albums/cleo-sol-gentlewoman/",
+    "description": "As she continues her mainstream ascent, the London soul singer embraces a wearied yet grateful tone, but the vagueness of her songwriting sometimes undercuts her grand performances.",
+    "reviewer": "Stephen Kearse",
+    "image": "https://media.pitchfork.com/photos/6b184db551c0da93673ef9fa/1:1/w_768,c_limit/Cleo%20Sol%20Gentlewoman.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b16d3d08b67fc344c05657d",
     "artist": "Rockie Rode",
     "title": "Babylon",
