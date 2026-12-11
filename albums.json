@@ -1,5 +1,77 @@
 [
   {
+    "id": "6b199391faf6eab2424828f1",
+    "artist": "HappyDranker",
+    "title": "The Clean Up Crew - Volume 1",
+    "score": 8.3,
+    "bnm": true,
+    "bnr": false,
+    "genres": [
+      "Rap"
+    ],
+    "date": "2026-12-10T05:03:00.000Z",
+    "dateFormatted": "December 10, 2026",
+    "url": "/reviews/albums/happydranker-the-clean-up-crew-volume-1/",
+    "description": "The 34-track showcase from the masked Philly rapper is the work of a true original: heartfelt yet abstract, disarmingly funny and pit-in-your-stomach bleak.",
+    "reviewer": "Dylan Green",
+    "image": "https://media.pitchfork.com/photos/6b1992ed70eb4d285279143f/1:1/w_768,c_limit/Happy%20Dranker%20The%20Clean%20Up%20Crew%20-%20Volume%201.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b19961f082c96ceaa3ea937",
+    "artist": "2 Chainz",
+    "title": "Playaz Only Live Once",
+    "score": 7.2,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rap"
+    ],
+    "date": "2026-12-10T05:02:00.000Z",
+    "dateFormatted": "December 10, 2026",
+    "url": "/reviews/albums/2-chainz-playaz-only-live-once/",
+    "description": "Teaming with producer Statik Selektah, the Atlanta rapper sounds relaxed and self-assured on his latest album. It’s a good hang.",
+    "reviewer": "Dash Lewis",
+    "image": "https://media.pitchfork.com/photos/6b1994e95a77fd4597eed923/1:1/w_768,c_limit/3000x3000bb-100.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b180bf44fee4c76ed04c789",
+    "artist": "Catherine Elicson",
+    "title": "River of Fat",
+    "score": 7.5,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-10T05:01:00.000Z",
+    "dateFormatted": "December 10, 2026",
+    "url": "/reviews/albums/catherine-elicson-river-of-fat/",
+    "description": "​​The Empath singer’s first solo album is rooted in sturdy songwriting and memorable hooks, juxtaposing noisy experiments with stripped-down love songs.",
+    "reviewer": "Daniel Bromfield",
+    "image": "https://media.pitchfork.com/photos/6b180b3be45a4a7db51e4b59/1:1/w_768,c_limit/Catherine%20Elicson-River%20of%20Fat2.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b19a74d70e47d636a30650c",
+    "artist": "Flora Hibberd",
+    "title": "Mammoth",
+    "score": 7.4,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Folk/Country"
+    ],
+    "date": "2026-12-10T05:00:00.000Z",
+    "dateFormatted": "December 10, 2026",
+    "url": "/reviews/albums/flora-hibberd-mammoth/",
+    "description": "The London-born, Paris-based songwriter reimagines her stark folk sound on her bigger, brighter second album, with chamber-pop arrangements and an appearance from Sufjan Stevens.",
+    "reviewer": "Cameron Cook",
+    "image": "https://media.pitchfork.com/photos/6b19a6725f7148be3bb4d501/1:1/w_768,c_limit/3000x3000bb-100-1.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b1836375c52a1c930a16b44",
     "artist": "Burial",
     "title": "Shy Occult / Laters EP",
