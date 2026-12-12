@@ -1,5 +1,24 @@
 [
   {
+    "id": "6b1c34078011902d23248d18",
+    "artist": "Silkworm",
+    "title": "Firewater (30th Anniversary Edition)",
+    "score": 8.5,
+    "bnm": false,
+    "bnr": true,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-12T05:00:00.000Z",
+    "dateFormatted": "December 12, 2026",
+    "url": "/reviews/albums/silkworm-firewater-30th-anniversary-edition/",
+    "description": "Full of dazzling guitarwork and murky barfly narratives, the Montana band’s fourth album was the peak of a career-long exploration of indie rock sensibilities and old-school rock’n’roll debauchery.",
+    "reviewer": "Jayson Greene",
+    "image": "https://media.pitchfork.com/photos/6b1d75ae75d81deed40da5ab/1:1/w_768,c_limit/Silkworm%20Firewater%2030th%20Anniversary%20Edition.jpg",
+    "releaseYear": 2026,
+    "originalYear": 1996
+  },
+  {
     "id": "6b1af7b29d60e7f32a510b77",
     "artist": "Panda Bear",
     "title": "pb band live 25 at power station",
