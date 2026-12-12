@@ -1,5 +1,77 @@
 [
   {
+    "id": "6b1af7b29d60e7f32a510b77",
+    "artist": "Panda Bear",
+    "title": "pb band live 25 at power station",
+    "score": 8.1,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic"
+    ],
+    "date": "2026-12-11T05:03:00.000Z",
+    "dateFormatted": "December 11, 2026",
+    "url": "/reviews/albums/panda-bear-pb-band-live-25-at-power-station/",
+    "description": "Panda Bear gathers his new five-piece stage ensemble for a live-in-the-studio album that doubles as a galvanizing career retrospective. It rips.",
+    "reviewer": "Zach Schonfeld",
+    "image": "https://media.pitchfork.com/photos/6b16fbd7cd4f5fb1c20419b7/1:1/w_768,c_limit/3000x3000bb-100%20(13).jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b1b037582a973814a79b824",
+    "artist": "Lotti Tauber",
+    "title": "Concern and Simplicity Volume 1: Original Recordings, 1981&#8211;1986",
+    "score": 8.3,
+    "bnm": false,
+    "bnr": true,
+    "genres": [
+      "Experimental"
+    ],
+    "date": "2026-12-11T05:02:00.000Z",
+    "dateFormatted": "December 11, 2026",
+    "url": "/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/",
+    "description": "A new archival release gathers pieces from the late Swiss pianist, a prolific but relatively unknown artist whose captivating music fuses 20th-century minimalism with homegrown spiritualism.",
+    "reviewer": "Philip Sherburne",
+    "image": "https://media.pitchfork.com/photos/6b1b02fabe1ad41f0e4e2be9/1:1/w_768,c_limit/Lotti%20Tauber-Concern%20and%20Simplicity%20Volume%201-%20Original%20Recordings,%201981%E2%80%931986.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b1aaf196bb26f680f6e8573",
+    "artist": "Team Dresch",
+    "title": "Furthermore",
+    "score": 7.7,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-11T05:01:00.000Z",
+    "dateFormatted": "December 11, 2026",
+    "url": "/reviews/albums/team-dresch-furthermore/",
+    "description": "On their first new record in three decades, the queercore trailblazers return to their well-honed mix of righteous fury and reassurance in a set of buoyant, melodic punk songs.",
+    "reviewer": "NM Mashurov",
+    "image": "https://media.pitchfork.com/photos/6a394785e14e40762c5053e2/1:1/w_768,c_limit/Team-Dresch-Furthermore.jpeg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b1af6ecf229f9b5b1c7389f",
+    "artist": "Cute Door",
+    "title": "Impossible Moose",
+    "score": 7.3,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Pop/R&B"
+    ],
+    "date": "2026-12-11T05:00:00.000Z",
+    "dateFormatted": "December 11, 2026",
+    "url": "/reviews/albums/cute-door-impossible-moose/",
+    "description": "The New York singer and visual artist fuses deadpan comedy and surreal horror on a set of oddly compelling club tracks.",
+    "reviewer": "Harry Tafoya",
+    "image": "https://media.pitchfork.com/photos/6b1af5f90818b893686016af/1:1/w_768,c_limit/Cute%20Door%20Impossible%20Moose.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b199391faf6eab2424828f1",
     "artist": "HappyDranker",
     "title": "The Clean Up Crew - Volume 1",
