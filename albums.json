@@ -1,5 +1,24 @@
 [
   {
+    "id": "6b1c0c2b573f7266b23a2a64",
+    "artist": "Kraftwerk",
+    "title": "Ralf &amp; Florian",
+    "score": 9.2,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic",
+      "Rock"
+    ],
+    "date": "2026-12-13T05:00:00.000Z",
+    "dateFormatted": "December 13, 2026",
+    "url": "/reviews/albums/kraftwerk-ralf-and-florian/",
+    "description": "Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit the auspicious 1973 album that presented the German artists in a state of motion, touching on new age, minimalism, and exotica, with previews of the pop innovators they would soon become.",
+    "reviewer": "Mark Richardson",
+    "image": "https://media.pitchfork.com/photos/6b1c0b8964ca11b9d752bce9/1:1/w_768,c_limit/Kraftwerk%20Ralf%20and%20Florian.jpeg",
+    "releaseYear": 1973
+  },
+  {
     "id": "6b1c34078011902d23248d18",
     "artist": "Silkworm",
     "title": "Firewater (30th Anniversary Edition)",
