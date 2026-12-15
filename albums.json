@@ -1,5 +1,78 @@
 [
   {
+    "id": "6b1c54ab64ca11b9d752bebe",
+    "artist": "Able Baker",
+    "title": "Able Baker",
+    "score": 8.2,
+    "bnm": true,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-14T05:03:00.000Z",
+    "dateFormatted": "December 14, 2026",
+    "url": "/reviews/albums/able-baker-able-baker/",
+    "description": "The Midwest band’s debut full-length is one of the year’s best rock albums, spilling over with hooks, harmonies, and feelings that can’t be faked.",
+    "reviewer": "Nina Corcoran",
+    "image": "https://media.pitchfork.com/photos/6b1c3d99be1ad41f0e4e2fba/1:1/w_768,c_limit/Able%20Baker%20Able%20Baker.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b1c40f59f7897e5f6dcdced",
+    "artist": "LUCY (Cooper B. Handy)",
+    "title": "CITIZEN’S ARREST",
+    "score": 7.3,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Pop/R&B",
+      "Experimental"
+    ],
+    "date": "2026-12-14T05:02:00.000Z",
+    "dateFormatted": "December 14, 2026",
+    "url": "/reviews/albums/lucy-cooper-b-handy-citizens-arrest/",
+    "description": "Though his music has always had streaks of humor, Cooper B. Handy’s latest album instead emphasizes raw emotion and upsampled acoustic instruments&#8212;a showcase of his best impulses as a songwriter.",
+    "reviewer": "Raphael Helfand",
+    "image": "https://media.pitchfork.com/photos/6b1c3ff7427af6b8b12bed12/1:1/w_768,c_limit/LUCY-Citzen's%20Arrest.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b1c184ba5f0cc196d394012",
+    "artist": "Yendry",
+    "title": "Como agua",
+    "score": 7.6,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Pop/R&B"
+    ],
+    "date": "2026-12-14T05:01:00.000Z",
+    "dateFormatted": "December 14, 2026",
+    "url": "/reviews/albums/yendry-como-agua/",
+    "description": "The Dominican-Italian singer-songwriter’s debut album addresses the paradoxes of migration in a dynamic set of songs fusing bolero, bachata, R&amp;B, and more.",
+    "reviewer": "Stefanie Fernández",
+    "image": "https://media.pitchfork.com/photos/6b1c17ed573f7266b23a2acb/1:1/w_768,c_limit/Yendry%20-%20Como%20Agua.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b197c87829fa85fa1122458",
+    "artist": "Tyondai Braxton",
+    "title": "Splayed Werks",
+    "score": 6.9,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic"
+    ],
+    "date": "2026-12-14T05:00:00.000Z",
+    "dateFormatted": "December 14, 2026",
+    "url": "/reviews/albums/tyondai-braxton-splayed-werks/",
+    "description": "The former Battles frontman fuses classical composition with mind-bending sound design on an album of unruly laboratory experiments itching to escape containment.",
+    "reviewer": "Daniel Bromfield",
+    "image": "https://media.pitchfork.com/photos/6b197c0f3039e32675492ca3/1:1/w_768,c_limit/Tyondai%20Braxton%20-%20Splayed%20Werks.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b1c0c2b573f7266b23a2a64",
     "artist": "Kraftwerk",
     "title": "Ralf &amp; Florian",
