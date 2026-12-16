@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://the-fork.vercel.app/</loc><priority>1.0</priority></url>
+<url><loc>https://the-fork.vercel.app/album/don-toliver-nitrous</loc><priority>0.6</priority></url>
+<url><loc>https://the-fork.vercel.app/album/vanishing-twin-archives</loc><priority>0.6</priority></url>
+<url><loc>https://the-fork.vercel.app/album/lene-3000-greatest-swamp-hits</loc><priority>0.6</priority></url>
 <url><loc>https://the-fork.vercel.app/album/oklou-rob-in-waves-original-soundtrack</loc><priority>0.6</priority></url>
 <url><loc>https://the-fork.vercel.app/album/popol-vuh-the-great-ecstasy-of-woodcarver-steiner-original-score-amp-variations</loc><priority>0.6</priority></url>
 <url><loc>https://the-fork.vercel.app/album/fenne-lily-win-win</loc><priority>0.6</priority></url>

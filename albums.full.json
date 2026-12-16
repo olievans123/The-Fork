@@ -1,5 +1,60 @@
 [
   {
+    "id": "6b217a7152b1172a39da19e2",
+    "artist": "Don Toliver",
+    "title": "NITROUS",
+    "score": 5.7,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rap"
+    ],
+    "date": "2026-12-16T05:02:00.000Z",
+    "dateFormatted": "December 16, 2026",
+    "url": "/reviews/albums/don-toliver-nitrous/",
+    "description": "The monocultural rap star knows how to make his albums feel like an event, but the music itself barely leaves an impression.",
+    "reviewer": "Dash Lewis",
+    "image": "https://media.pitchfork.com/photos/6b217a1c1af296e5a17a7faf/1:1/w_768,c_limit/Don%20Toliver%20-%20NITROUS%20cover%20art.jpeg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b218b628b80b1c3f5f964b1",
+    "artist": "Vanishing Twin",
+    "title": "Archives",
+    "score": 7.6,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-16T05:01:00.000Z",
+    "dateFormatted": "December 16, 2026",
+    "url": "/reviews/albums/vanishing-twin-archives/",
+    "description": "With members now split between France and England, the band collaborated virtually for its fifth album, embracing a mode of leisurely tinkering that yields sprawling, enchanting psych-pop songs.",
+    "reviewer": "Ben Cardew",
+    "image": "https://media.pitchfork.com/photos/6af33dfd101779a2910f71de/1:1/w_768,c_limit/Vanishing-Twin-Archives.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b21768bc518f6311874cefb",
+    "artist": "lene 3000",
+    "title": "Greatest swamp hits",
+    "score": 7.5,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic",
+      "Pop/R&B"
+    ],
+    "date": "2026-12-16T05:00:00.000Z",
+    "dateFormatted": "December 16, 2026",
+    "url": "/reviews/albums/lene-3000-greatest-swamp-hits/",
+    "description": "Working in a lineage of bizarre and enchanted electronic pop, the Norwegian artist’s icy synths and sugary rave-ups feel simultaneously sensuous and mischievous.",
+    "reviewer": "Sasha Geffen",
+    "image": "https://media.pitchfork.com/photos/6b2175fec518f6311874cef6/1:1/w_768,c_limit/lene%203000%20-%20Greatest%20swamp%20hits%20album%20art.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b202fde2a044feee2cc35dc",
     "artist": "Oklou / ROB",
     "title": "In Waves (Original Soundtrack)",
