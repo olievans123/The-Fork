@@ -1,5 +1,59 @@
 [
   {
+    "id": "6b202fde2a044feee2cc35dc",
+    "artist": "Oklou / ROB",
+    "title": "In Waves (Original Soundtrack)",
+    "score": 7.6,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Pop/R&B"
+    ],
+    "date": "2026-12-15T05:02:00.000Z",
+    "dateFormatted": "December 15, 2026",
+    "url": "/reviews/albums/oklou-rob-in-waves-original-soundtrack/",
+    "description": "The French pop musicians collaborate on a soft and empathetic score for the new animated film, a heartbreaking surfers’ love story based on illustrator AJ Dungo’s memoir.",
+    "reviewer": "Billie Bugara",
+    "image": "https://media.pitchfork.com/photos/6b16fba9bcb6e933fe872fdd/1:1/w_768,c_limit/3000x3000bb-100%20(12).jpg"
+  },
+  {
+    "id": "6b201fe2f6395e39de0ea059",
+    "artist": "Popol Vuh",
+    "title": "The Great Ecstasy of Woodcarver Steiner (Original Score &amp; Variations)",
+    "score": 6.5,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic"
+    ],
+    "date": "2026-12-15T05:01:00.000Z",
+    "dateFormatted": "December 15, 2026",
+    "url": "/reviews/albums/popol-vuh-the-great-ecstasy-of-woodcarver-steiner-original-score-and-variations/",
+    "description": "Remixes from ML Buch, james k, and Lorenzo Senni round out a handful of atmospheric soundtrack cues that krautrockers Popol Vuh contributed to Werner Herzog’s 1974 film about ski flyers.",
+    "reviewer": "Daniel Bromfield",
+    "image": "https://media.pitchfork.com/photos/6b201e9dcb56bc975ba76dc9/1:1/w_768,c_limit/Popol%20Vuh%20-%20The%20Great%20Ecstasy%20of%20Woodcarver%20Steiner.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b1ffe6aa464e95856a0bea3",
+    "artist": "Fenne Lily",
+    "title": "Win Win",
+    "score": 6.1,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Folk/Country",
+      "Rock"
+    ],
+    "date": "2026-12-15T05:00:00.000Z",
+    "dateFormatted": "December 15, 2026",
+    "url": "/reviews/albums/fenne-lily-win-win/",
+    "description": "The singer-songwriter’s fourth album showcases polite-sounding breakup songs. Its best moments puncture the overwhelmingly placid mood with astute lyrical jabs.",
+    "reviewer": "Linnie Greene",
+    "image": "https://media.pitchfork.com/photos/6b1ffdd1f15dcced58cfcfc1/1:1/w_768,c_limit/Fenne%20Lily-Win%20Win.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b1c54ab64ca11b9d752bebe",
     "artist": "Able Baker",
     "title": "Able Baker",
