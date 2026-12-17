@@ -1,5 +1,59 @@
 [
   {
+    "id": "6b22bd908b80b1c3f5f96769",
+    "artist": "Ween",
+    "title": "Boognish Provides",
+    "score": 7.4,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-17T05:02:00.000Z",
+    "dateFormatted": "December 17, 2026",
+    "url": "/reviews/albums/ween-boognish-provides/",
+    "description": "Ween continue a year of archival releases with a live compilation from the <em>Chocolate &amp; Cheese</em> tour. This 2xLP selection showcases their striking musicianship and uncanny pop sensibilities.",
+    "reviewer": "Sadie Sartini Garner",
+    "image": "https://media.pitchfork.com/photos/6b22bce190c64fc05daacce4/1:1/w_768,c_limit/Ween%20Boognish%20Provides.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b21954c90c64fc05daac98a",
+    "artist": "Yuma Koda",
+    "title": "Amid Kinos",
+    "score": 7.4,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Electronic"
+    ],
+    "date": "2026-12-17T05:01:00.000Z",
+    "dateFormatted": "December 17, 2026",
+    "url": "/reviews/albums/yuma-koda-amid-kinos/",
+    "description": "Fusing jazz, ambient, downtempo, and neo-classical, the Japanese composer’s debut album is like the arthouse films from his father’s independent cinema: richly layered and transporting.",
+    "reviewer": "Dash Lewis",
+    "image": "https://media.pitchfork.com/photos/6b21948fcf1e42fc5a422def/1:1/w_768,c_limit/Yuma%20Koda%20-%20Amid%20Kinos.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b22b3e885429d4708d2e731",
+    "artist": "Superfan",
+    "title": "My Piledriver Heart",
+    "score": 7.3,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-17T05:00:00.000Z",
+    "dateFormatted": "December 17, 2026",
+    "url": "/reviews/albums/superfan-my-piledriver-heart/",
+    "description": "Kali Priya Flanagan’s richly textured songwriting evokes cloud rock and brooding slowcore but speaks a private dream language of its own.",
+    "reviewer": "Mitch Therieau",
+    "image": "https://media.pitchfork.com/photos/6b22b38a8b80b1c3f5f9675b/1:1/w_768,c_limit/Superfan%20-%20My%20Piledriver%20Heart%20album%20art.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b217a7152b1172a39da19e2",
     "artist": "Don Toliver",
     "title": "NITROUS",
