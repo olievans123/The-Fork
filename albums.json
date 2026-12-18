@@ -1,5 +1,61 @@
 [
   {
+    "id": "6b23df1aecfb7c969c0a4316",
+    "artist": "Cameron Winter / Dave Harrington",
+    "title": "Heavy Metal Redux",
+    "score": 7.5,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock",
+      "Electronic",
+      "Jazz"
+    ],
+    "date": "2026-12-18T05:02:00.000Z",
+    "dateFormatted": "December 18, 2026",
+    "url": "/reviews/albums/cameron-winter-dave-harrington-heavy-metal-redux/",
+    "description": "Mysteriously furnished with the stems to Winter’s 2024 album, the Darkside guitarist channeled a stretch of late-night mischief-making into this semi-authorized bootleg of loosey-goosey dubs.",
+    "reviewer": "Gabriel Szatan",
+    "image": "https://media.pitchfork.com/photos/6b23dd427625c8d9c8ae577b/1:1/w_768,c_limit/Cameron%20Winter%20+%20Dave%20Harrington%20-%20Heavy%20Metal%20Redux.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b2410b268e9dd4e6e39a23f",
+    "artist": "nowhere else to be",
+    "title": "nowhere else to be",
+    "score": 7.9,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-18T05:01:00.000Z",
+    "dateFormatted": "December 18, 2026",
+    "url": "/reviews/albums/nowhere-else-to-be-nowhere-else-to-be/",
+    "description": "The enigmatic Canadian duo makes a splash on its ambitious and meticulously crafted debut, calling back to two decades of indie rock classics.",
+    "reviewer": "Ian Cohen",
+    "image": "https://media.pitchfork.com/photos/6b240fe644efb73147d834c8/1:1/w_768,c_limit/nowhere%20else%20to%20be%20nowhere%20else%20to%20be.jpg",
+    "releaseYear": 2026
+  },
+  {
+    "id": "6b24043c68e9dd4e6e39a1f5",
+    "artist": "Joyce Wrice",
+    "title": "MACHIKO",
+    "score": 7.6,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Pop/R&B"
+    ],
+    "date": "2026-12-18T05:00:00.000Z",
+    "dateFormatted": "December 18, 2026",
+    "url": "/reviews/albums/joyce-wrice-machiko/",
+    "description": "The California singer’s second album communicates the newfound luxury of self-understanding with plush R&amp;B productions that feel modern yet classically sophisticated.",
+    "reviewer": "H.D. Angel",
+    "image": "https://media.pitchfork.com/photos/6b2403c585429d4708d2e8ca/1:1/w_768,c_limit/Joyce%20Wrice%20-%20MACHIKO%20album%20art.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b22bd908b80b1c3f5f96769",
     "artist": "Ween",
     "title": "Boognish Provides",
