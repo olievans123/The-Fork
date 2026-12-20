@@ -1,5 +1,23 @@
 [
   {
+    "id": "6b2413a468e9dd4e6e39a288",
+    "artist": "Van Morrison",
+    "title": "Veedon Fleece",
+    "score": 10,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rock"
+    ],
+    "date": "2026-12-20T05:00:00.000Z",
+    "dateFormatted": "December 20, 2026",
+    "url": "/reviews/albums/van-morrison-veedon-fleece/",
+    "description": "Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit a mystical and brokenhearted masterpiece by the Irish singer, working at the peak of his powers.",
+    "reviewer": "Tal Rosenberg",
+    "image": "https://media.pitchfork.com/photos/6b2411e868e9dd4e6e39a27e/1:1/w_768,c_limit/Van%20Morrison%20Veedon%20Fleece.jpg",
+    "releaseYear": 1974
+  },
+  {
     "id": "6b22dde004db83827115876d",
     "artist": "Joanne Robertson",
     "title": "Wildflower",
