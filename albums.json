@@ -1,5 +1,23 @@
 [
   {
+    "id": "6b258373ca67de7db57f56ad",
+    "artist": "xaviersobased",
+    "title": "Mo Control aka Moken Trol EP",
+    "score": 7.6,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Rap"
+    ],
+    "date": "2026-12-21T05:00:00.000Z",
+    "dateFormatted": "December 21, 2026",
+    "url": "/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep/",
+    "description": "On a brief EP following his major label debut, the New York rapper revisits the unhinged sound of his early work with newfound ferocity and paranoia.",
+    "reviewer": "Kieran Press-Reynolds",
+    "image": "https://media.pitchfork.com/photos/6b2582f30b097c804baab050/1:1/w_768,c_limit/xaviersobased%20Mo%20Control%20aka%20Moken%20Trol.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b2413a468e9dd4e6e39a288",
     "artist": "Van Morrison",
     "title": "Veedon Fleece",
