@@ -1,5 +1,23 @@
 [
   {
+    "id": "6b2954a4b2d54d9340734276",
+    "artist": "Matilda Tjäder",
+    "title": "Shelf Life",
+    "score": 7.5,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Experimental"
+    ],
+    "date": "2026-12-23T05:00:00.000Z",
+    "dateFormatted": "December 23, 2026",
+    "url": "/reviews/albums/matilda-tjader-shelf-life/",
+    "description": "The Swedish multidisciplinary artist’s latest work is a prescient and elegiac album about consumerism that plays like an anarchist poetry reading hosted by compulsive shoppers.",
+    "reviewer": "Anna Gaca",
+    "image": "https://media.pitchfork.com/photos/6b2953c807c244649377d6f5/1:1/w_768,c_limit/Matilda%20Tja%CC%88der%20Shelf%20Life.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b2421bd68e9dd4e6e39a3d4",
     "artist": "Girl Ultra",
     "title": "RRRomeo",
