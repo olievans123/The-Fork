@@ -1,5 +1,25 @@
 [
   {
+    "id": "6b2955edb2d54d93407342d8",
+    "artist": "Sebadoh",
+    "title": "Harmacy (30th Anniversary Expanded Edition)",
+    "score": 7.9,
+    "bnm": false,
+    "bnr": false,
+    "genres": [
+      "Experimental",
+      "Rock"
+    ],
+    "date": "2026-12-26T05:00:00.000Z",
+    "dateFormatted": "December 26, 2026",
+    "url": "/reviews/albums/sebadoh-harmacy-30th-anniversary-expanded-edition/",
+    "description": "Conceived in hope of a mainstream breakthrough, the indie rock band’s intimate and messy 1996 album gets the reissue treatment with a bonus disc of alternative takes and live recordings.",
+    "reviewer": "Stephen Thomas Erlewine",
+    "image": "https://media.pitchfork.com/photos/6b29552c78625bc9c1f7480a/1:1/w_768,c_limit/Sebadoh%20Harmacy%20(30th%20Anniversary%20Expanded%20Edition).jpg",
+    "releaseYear": 2026,
+    "originalYear": 1996
+  },
+  {
     "id": "6b2954a4b2d54d9340734276",
     "artist": "Matilda Tjäder",
     "title": "Shelf Life",
