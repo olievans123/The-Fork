@@ -1,5 +1,21 @@
 [
   {
+    "id": "6b29826ec3c2c2e8efb6679a",
+    "artist": "Personal Trainer",
+    "title": "Human Assholes",
+    "score": 7.3,
+    "bnm": false,
+    "bnr": false,
+    "genres": [],
+    "date": "2026-12-29T05:00:00.000Z",
+    "dateFormatted": "December 29, 2026",
+    "url": "/reviews/personal-trainer-human-assholes/",
+    "description": "The Amsterdam indie rockers’ third album packs jittery energy and extra musical flair into Willem Smit’s stories of everyman uncertainty and triumph.",
+    "reviewer": "Nina Corcoran",
+    "image": "https://media.pitchfork.com/photos/6b29814df632ce00d438094c/1:1/w_768,c_limit/Personal%20Trainer%20-%20Human%20Assholes.jpg",
+    "releaseYear": 2026
+  },
+  {
     "id": "6b20319d2a0c6ced269dbbb3",
     "artist": "claire rousay / Martyna Basta",
     "title": "hotel room",
